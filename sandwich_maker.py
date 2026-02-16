@@ -3,7 +3,6 @@ class SandwichMaker:
         self.machine_resources = resources
 
     def check_resources(self, ingredients):
-        """Returns True when order can be made, False if ingredients are insufficient."""
         for item in ingredients:
             if ingredients[item] > self.machine_resources.get(item,0):
                 print("There are not enough resources.")

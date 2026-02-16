@@ -3,7 +3,6 @@ from sandwich_maker import SandwichMaker
 from cashier import Cashier
 
 
-# Make an instance of other classes here
 resources = data.resources
 recipes = data.recipes
 sandwich_maker_instance = SandwichMaker(resources)
