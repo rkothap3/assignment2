@@ -1,7 +1,6 @@
 class Cashier:
     def __init__(self):
         pass
-
     def process_coins(self):
         print("Please insert coins")
         quarters = int(input("Quarters: "))

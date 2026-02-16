@@ -10,7 +10,6 @@ cashier_instance = Cashier()
 
 
 
-
 def main():
     choice = input("What size sandwich would you like? (small/medium/large): ")
     if choice not in recipes:
